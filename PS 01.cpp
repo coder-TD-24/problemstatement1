@@ -11,6 +11,7 @@ int main() {
     int n = a.size();
     cout << "Enter the number of shifts: ";
     cin >> d;
+    d = d%26;
     int x = a[0];
     for (int i=0; i<n; i++) {
     x = a[i];
